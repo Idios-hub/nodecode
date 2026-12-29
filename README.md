@@ -27,6 +27,8 @@
 
 <p align="center"><sub><i>you can't read PDFs. teach yourself.</i> It defines <code>read-pdf</code>, keeps it, and reads the invoice. The shell and every evaluation are real; the model's replies are scripted so the take repeats.</sub></p>
 
+> **Idios-hub fork notice:** This repository is a mirror and temporary patch-staging fork only. Viraz consumes pinned official upstream releases by default; do not use this fork's moving branch as a production dependency. See [IDIOS-FORK-POLICY.md](IDIOS-FORK-POLICY.md).
+
 Nodecode is an agent that rewrites itself. It runs as one process in SBCL, a Common Lisp system, and shells attach to it. The model has one tool: it evaluates Lisp in the running program and keeps what it defines.
 
 ## Install
